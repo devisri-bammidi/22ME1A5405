@@ -1,0 +1,26 @@
+.url-paper {
+  border-radius: 12px;       /* Rounded corners for the main container */
+  background: #fafafa;       /* Light grey background */
+  padding: 1.5rem;           /* Optional padding to add spacing inside */
+}
+
+.result-box {
+  background-color: #f0f4ff; /* Very light blue background for results */
+  border-radius: 8px;        /* Slightly rounded corners */
+  padding: 1rem;             /* Padding inside the box */
+  margin-top: 1rem;          /* Space above from other elements */
+}
+
+.short-link {
+  display: inline-block;     /* Inline-block for link behavior */
+  font-weight: 600;          /* Semi-bold font weight */
+  color: #1a73e8;            /* Blue color similar to Google links */
+  text-decoration: none;     /* Remove underline */
+  margin-bottom: 0.5rem;     /* Bottom margin for spacing */
+  word-wrap: break-word;     /* Wrap long words to avoid overflow */
+  word-break: break-word;    /* Break words that are too long */
+}
+
+.short-link:hover {
+  text-decoration: underline; /* Underline on hover for good UX feedback */
+}
